@@ -22,5 +22,5 @@
 
 ### Store and Retrieve Data
 
-###Different Background Images
+### Different Background Images
   - Dynamic backgrounds
