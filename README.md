@@ -1,0 +1,26 @@
+
+### Multiple activities:
+  - Main activity
+  - Location activity
+  - Severe alerts activity 
+
+### Interactive Components:
+  - Switch between saved Cites
+  - Switch between F and C
+  - Refresh/navigate to other screens
+  - Text input to add city
+  - A button to save the city
+  - Listview to load a saved city or delete it
+  - A checkbox for alert tyes
+  - A test button for the alerts
+
+### Must be able to send notification
+
+### Services:
+  - Alarm to check API for severe weather
+  - Media player to play severe weather siren when alert is triggered
+
+### Store and Retrieve Data
+
+###Different Background Images
+  - Dynamic backgrounds
