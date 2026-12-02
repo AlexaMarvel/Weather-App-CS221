@@ -5,7 +5,7 @@
 ### Multiple activities:
   - Main activity (Haylee)
   - Location activity (Alexa)
-  - Severe alerts activity 
+  - Severe alerts activity (Haylee)
 
 ### Interactive Components:
   - Switch between saved Cites
@@ -17,7 +17,7 @@
   - A checkbox for alert tyes
   - A test button for the alerts
 
-### Must be able to send notification
+### Must be able to send notification (Alexa)
 
 ### Services:
   - Alarm to check API for severe weather
