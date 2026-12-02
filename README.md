@@ -26,4 +26,4 @@
 ### Store and Retrieve Data
 
 ### Different Background Images
-  - Dynamic backgrounds
+  - Dynamic backgrounds (Alexa)
