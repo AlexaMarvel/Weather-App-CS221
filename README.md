@@ -1,5 +1,8 @@
 ### Project Requirements 
 
+Alexa Ma (AM)
+Haylee B (HB)
+
 ---
 
 ### Multiple activities:
