@@ -1,7 +1,6 @@
 ### Project Requirements 
 
-Alexa Ma (AM)
-Haylee B (HB)
+Alexa Ma (AM) | Haylee B (HB)
 
 ---
 
