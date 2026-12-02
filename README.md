@@ -3,8 +3,8 @@
 ---
 
 ### Multiple activities:
-  - Main activity
-  - Location activity
+  - Main activity (Haylee)
+  - Location activity (Alexa)
   - Severe alerts activity 
 
 ### Interactive Components:
