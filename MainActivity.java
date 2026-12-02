@@ -1,7 +1,5 @@
 package com.example.weatherapp;
 
-// Make sure to switch package before using
-
 import android.content.SharedPreferences;
 import android.graphics.Color;
 import android.graphics.drawable.GradientDrawable;
@@ -15,6 +13,7 @@ import android.widget.LinearLayout;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
+import android.content.Intent;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -129,7 +128,8 @@ public class MainActivity extends AppCompatActivity {
         btnToLocations.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Toast.makeText(MainActivity.this, "Ready to connect LocationActivity next", Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MainActivity.this, LocationActivity.class);
+                startActivity(intent);
             }
         });
 
