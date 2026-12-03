@@ -1,1 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/alertsScrollLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#102027"
+    android:fillViewport="true"
+    android:padding="20dp">
 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvAlertsHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Severe Weather Alerts"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvActiveAlertCity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Monitoring: Carbondale"
+            android:textColor="#B0BEC5"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Alert Types to Watch"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/cbThunderstorm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Thunderstorms (WMO 95+)"
+            android:textColor="#ECEFF1"
+            android:textSize="16sp" />
+
+        <CheckBox
+            android:id="@+id/cbRainFlood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Heavy Rain / Showers (WMO 61–67, 80–82)"
+            android:textColor="#ECEFF1"
+            android:textSize="16sp" />
+
+        <CheckBox
+            android:id="@+id/cbSnowWinter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Snow / Winter Weather (WMO 71–77, 85–86)"
+            android:textColor="#ECEFF1"
+            android:textSize="16sp" />
+
+        <CheckBox
+            android:id="@+id/cbHighWind"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="High Winds (25+ mph / 11+ m/s)"
+            android:textColor="#ECEFF1"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/btnSaveAlertPrefs"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="Save Preferences" />
+
+            <Button
+                android:id="@+id/btnTestAlert"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="Test Alert" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnStopSiren"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Stop Siren" />
+
+        <TextView
+            android:id="@+id/tvAlertStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="#263238"
+            android:padding="14dp"
+            android:text="Status: Ready. Alarm checks API periodically."
+            android:textColor="#E0F7FA"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnBackToMain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Back to Main Weather" />
+
+    </LinearLayout>
+</ScrollView>
