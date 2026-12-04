@@ -136,7 +136,8 @@ public class MainActivity extends AppCompatActivity {
         btnToAlerts.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Toast.makeText(MainActivity.this, "Ready to connect SevereAlertsActivity next", Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MainActivity.this, SevereAlertsActivity.class);
+                startActivity(intent);
             }
         });
 
