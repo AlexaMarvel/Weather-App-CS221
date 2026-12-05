@@ -3,6 +3,8 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
     <application
         android:allowBackup="true"
@@ -21,6 +23,18 @@
 
         <activity
             android:name=".LocationActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AlertNotifier"
+            android:exported="false" />
+
+        <activity
+            android:name=".SevereAlertsActivity"
+            android:exported="false" />
+
+        <receiver
+            android:name=".SevereAlertsActivity$SevereAlertReceiver"
             android:exported="false" />
 
     </application>
